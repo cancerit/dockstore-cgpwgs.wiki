@@ -55,4 +55,8 @@ ds-cgpwgs.pl \
 -o /var/spool/results
 ```
 
+By default results are written to the home directory of the container so ensure you bind
+a large volume and set the `-home` variable.  As indicated above the location can be overridden
+via the options of `ds-cgpwgs.pl`.
+
 (page is based on 2.1.0+ releases)
