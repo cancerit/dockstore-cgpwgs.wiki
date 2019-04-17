@@ -57,4 +57,12 @@ singularity exec\
 -o /var/spool/results
 ```
 
+For a system automatically attaching _all local mount points_ (not default singularity behaviour)
+you need not specify any `exec` params (workdir, home, bind) but you should specify the `-outdir`
+option for `ds-cgpwgs.pl` to prevent data being written to your home directory.
+
+By default results are written to the home directory of the container so ensure you bind
+a large volume and set the `-home` variable.  As indicated above the location can be overridden
+via the options of `ds-cgpwgs.pl`
+
 (page is based on 2.1.0+ releases)
