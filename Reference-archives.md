@@ -1,13 +1,4 @@
-You need to construct archives emulating the following (the first element of the path within the archive is dropped in all cases):
-
-```
-ftp://ftp.sanger.ac.uk/pub/cancer/dockstore/human/core_ref_GRCh37d5.tar.gz
-ftp://ftp.sanger.ac.uk/pub/cancer/dockstore/human/VAGrENT_ref_GRCh37d5_ensembl_75.tar.gz
-ftp://ftp.sanger.ac.uk/pub/cancer/dockstore/human/SNV_INDEL_ref_GRCh37d5-fragment.tar.gz
-ftp://ftp.sanger.ac.uk/pub/cancer/dockstore/human/CNV_SV_ref_GRCh37d5_brass6+.tar.gz
-ftp://ftp.sanger.ac.uk/pub/cancer/dockstore/human/SUBCL_ref_GRCh37d5.tar.gz
-ftp://ftp.sanger.ac.uk/pub/cancer/dockstore/human/qcGenotype_GRCh37d5.tar.gz
-```
+We support a limited number of pre-constructed reference sets.
 
 ## Pre-generated reference sets
 
@@ -56,4 +47,4 @@ ftp://ftp.sanger.ac.uk/pub/cancer/dockstore/human/GRCh38_hla_decoy_ebv/README.md
 
 ## Generating alternative reference sets
 
-You are able to build your own reference bundles for different species and naming conventions.
+You are able to build your own reference bundles for different species and naming conventions.  You need to construct archives emulating those above (the first element of the path within the archive is dropped in all cases).
