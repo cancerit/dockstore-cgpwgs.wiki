@@ -35,7 +35,8 @@ The following is an example of the run command for singularity.  It assumes the 
 $ export CGPWGS_VER=X.X.X # SET ME
 singularity pull docker://quay.io/wtsicgp/dockstore-cgpwgs:$CGPWGS_VER
 
-singularity exec\
+singularity exec \
+ --cleanenv \
  --workdir /.../workspace  \
  --home /.../workspace:/home  \
  --bind /.../ref/human:/var/spool/ref:ro  \
