@@ -39,7 +39,7 @@ ftp://ftp.sanger.ac.uk/pub/cancer/dockstore/human/GRCh38_hla_decoy_ebv/SNV_INDEL
 ftp://ftp.sanger.ac.uk/pub/cancer/dockstore/human/GRCh38_hla_decoy_ebv/VAGrENT_ref_GRCh38_hla_decoy_ebv_ensembl_91.tar.gz
 ```
 
-All releases of reference file are stored in a `YYYYMM` folder, if you want consistent execution and further details please see the README:
+All releases of reference file are stored in a `YYYYMM` sub-folder, if you want consistent execution and further details please see the README:
 
 ```
 ftp://ftp.sanger.ac.uk/pub/cancer/dockstore/human/GRCh38_hla_decoy_ebv/README.md
