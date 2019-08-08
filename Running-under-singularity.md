@@ -29,7 +29,7 @@ Once unpacked the following options will all need to be pointed to the base of t
 
 ## Run command
 
-The following is an example of the run command for singularity.  It assumes the `-v` locations exist:
+The following is an example of the run command for singularity.  It assumes the `--bind` locations exist:
 
 ```bash 
 $ export CGPWGS_VER=X.X.X # SET ME
