@@ -47,3 +47,12 @@ ftp://ftp.sanger.ac.uk/pub/cancer/dockstore/human/GRCh38_hla_decoy_ebv/README.md
 ## Generating alternative reference sets
 
 You are able to build your own reference bundles for different species and naming conventions.  You need to construct archives emulating those above (the first element of the path within the archive is dropped in all cases).
+
+cgpwgs is an aggregate container holding multiple algorithms and each will needs its own reference requirements satisfied. We make use of many external resources like UCSC or Ensembl, if the species/build you want to use isn't supported by those resources you will probably struggle to generate the required reference files
+
+* [cgpmap reference files](https://github.com/cancerit/dockstore-cgpmap/wiki/1.-Reference-files) - while cgpmap is not in cgpwgs some of its reference files are shared by many of the algorithms
+* [cgpCaVEManWrapper reference files](https://github.com/cancerit/cgpCaVEManWrapper/wiki) - The cgpCaVEManWrapper paper is linked from its github wiki, see Support Protocol 2
+* [cgpPindel reference files](https://github.com/cancerit/cgpPindel/wiki) - The cgpPindel paper is linked from its github wiki, see Support Protocol 2
+* [VAGrENT reference files](https://github.com/cancerit/VAGrENT/wiki/Reference-Data-Generation) - Vagrent has a reference generation script detailed in its github wiki
+* [BRASS reference files](https://github.com/cancerit/BRASS/wiki) - The Brass reference generation is explained in its github wiki
+* [ascatNgs reference files](https://github.com/cancerit/ascatNgs/wiki) - The Ascat reference generation is explained in its github wiki
